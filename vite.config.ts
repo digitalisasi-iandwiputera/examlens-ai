@@ -7,6 +7,9 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     base: '/examlens-ai/',
+    define: {
+      'process.env': {},
+    },
     plugins: [
       react(),
       tailwindcss(),
