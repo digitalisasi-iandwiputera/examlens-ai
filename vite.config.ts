@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/examlens-ai/',
     plugins: [
       react(),
       tailwindcss(),
@@ -42,5 +43,3 @@ export default defineConfig(() => {
     },
   };
 });
-
-
