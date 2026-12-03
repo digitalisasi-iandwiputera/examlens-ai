@@ -1,0 +1,8 @@
+{
+  "name": "Remix ExamLens AI",
+  "description": "Aplikasi web pemeriksa lembar jawaban ujian Pilihan Ganda dan Esai tulisan tangan otomatis berbasis Gemini multimodal dengan verifikasi guru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
